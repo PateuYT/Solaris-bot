@@ -1,0 +1,19 @@
+{
+  "name": "solaris-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "express": "^4.21.0",
+    "mongoose": "^8.10.0",
+    "stripe": "^18.0.0",
+    "dotenv": "^16.4.0",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2",
+    "node-cron": "^3.0.3",
+    "bcryptjs": "^3.0.2"
+  }
+}
